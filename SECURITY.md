@@ -14,8 +14,11 @@ previous minor version will receive critical patches and security fixes.
 
 ## Reporting a Vulnerability
 
-To report a vulnerability please email admin@alerta.dev and you should
-receive a response within 48 hours. Do **not** open a GitHub issue.
+To report a vulnerability, use GitHub private vulnerability reporting at
+https://github.com/alerta/alerta/security/advisories/new or email
+security@alerta.io. You should receive a response within 48 hours. Do
+**not** open a public GitHub issue.
 
-If you have a patch include it in the email using `git format-patch`.
+If you have a patch, attach it to the report or include it in the email
+using `git format-patch`.
 
