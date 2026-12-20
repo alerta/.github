@@ -45,6 +45,10 @@ If applicable, add screenshots to help explain your problem.
 **Additional context**
 Add any other context about the problem here.
 
+**Will you submit a pull request?**
+Yes/No. Alerta is maintained in spare time: an issue with a pull request that
+fixes it gets reviewed and merged; an issue on its own may wait a long time.
+
 
 NOTE: Please provide as much information about your issue as possible.
 Failure to provide basic details about your specific environment make
