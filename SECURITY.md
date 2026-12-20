@@ -2,15 +2,17 @@
 
 ## Supported Versions
 
-Only the most recent minor release is being actively developed. One
-previous minor version will receive critical patches and security fixes.
+Fixes go into the latest minor release of each component. The previous
+minor release of the server also receives critical patches and security
+fixes.
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 8.1.x   | :white_check_mark: |
-| 8.0.x   | :x:                |
-| 7.5.x   | :white_check_mark: |
-| < 7.5   | :x:                |
+| Component      | Version | Supported          |
+| -------------- | ------- | ------------------ |
+| Server         | 9.2.x   | :white_check_mark: |
+| Server         | 9.1.x   | :white_check_mark: |
+| Server         | < 9.1   | :x:                |
+| Web UI         | 8.7.x   | :white_check_mark: |
+| Web UI         | < 8.7   | :x:                |
 
 ## Reporting a Vulnerability
 
